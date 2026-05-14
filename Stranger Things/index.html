@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Stranger Things | Netflix Original Series</title>
+  <meta name="description" content="Enter the world of Stranger Things — a supernatural mystery set in Hawkins, Indiana. Explore seasons, characters, and the terrifying Upside Down."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- ═══════════════ NAV ═══════════════ -->
+  <nav id="navbar">
+    <div class="nav-logo">
+      <span class="logo-text">STRANGER</span>
+      <span class="logo-text-things">THINGS</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#story" class="nav-link">Story</a></li>
+      <li><a href="#characters" class="nav-link">Characters</a></li>
+      <li><a href="#seasons" class="nav-link">Seasons</a></li>
+      <li><a href="#upside-down" class="nav-link">The Upside Down</a></li>
+    </ul>
+    <a href="#" class="nav-cta" id="watch-btn">Watch Now</a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">☰</button>
+  </nav>
+
+  <!-- ═══════════════ HERO ═══════════════ -->
+  <section id="hero">
+    <div class="particle-field" id="particles"></div>
+    <div class="hero-bg-gradient"></div>
+    <div class="hero-bg-vecna" id="vecna-bg"></div>
+    <div class="lightning-overlay"></div>
+
+    <div class="hero-content" id="hero-content">
+      <p class="hero-eyebrow reveal-text">NETFLIX ORIGINAL SERIES</p>
+      <h1 class="hero-title" id="hero-title">
+        <span class="title-line">STRANGER</span>
+        <span class="title-line things-line">THINGS</span>
+      </h1>
+      <p class="hero-tagline">The darkness beneath your world is more alive than you think.</p>
+      <div class="hero-buttons">
+        <a href="#seasons" class="btn btn-primary">▶ Explore Seasons</a>
+        <a href="#story" class="btn btn-secondary">Learn More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ STORY ═══════════════ -->
+  <section id="story">
+    <div class="section-inner">
+      <div class="story-grid">
+        <div class="story-text scroll-reveal">
+          <span class="section-tag">THE STORY</span>
+          <h2 class="section-heading">A Town. A Mystery. <br/>Another World.</h2>
+          <p class="story-body">When a young boy named Will Byers vanishes in the small town of Hawkins, Indiana, his friends, family, and the local police chief launch a desperate search for answers. But what they uncover is an unimaginable secret — a series of terrifying supernatural events, a mysterious girl with psychokinetic abilities called Eleven, and a shadowy alternate dimension known as <strong>The Upside Down.</strong></p>
+          <p class="story-body">Created by the Duffer Brothers and set in the 1980s, <em>Stranger Things</em> is a love letter to the films and culture of that era — blending supernatural horror, childhood wonder, and deep human connection.</p>
+          <div class="story-stats">
+            <div class="stat-item">
+              <span class="stat-number" data-target="4">0</span>
+              <span class="stat-label">Seasons</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-target="42">0</span>
+              <span class="stat-label">Episodes</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-target="140">0</span>
+              <span class="stat-label">Million Viewers</span>
+            </div>
+          </div>
+        </div>
+        <div class="story-visual scroll-reveal delay-2">
+          <div class="polaroid-stack">
+            <div class="polaroid polaroid-1">
+              <div class="polaroid-img hawkins-img"></div>
+              <p class="polaroid-caption">Hawkins, Indiana 1983</p>
+            </div>
+            <div class="polaroid polaroid-2">
+              <div class="polaroid-img eleven-img"></div>
+              <p class="polaroid-caption">Eleven — Subject #011</p>
+            </div>
+            <div class="polaroid polaroid-3">
+              <div class="polaroid-img lab-img"></div>
+              <p class="polaroid-caption">Hawkins National Lab</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ CHARACTERS ═══════════════ -->
+  <section id="characters">
+    <div class="section-inner">
+      <div class="section-header scroll-reveal">
+        <span class="section-tag">THE CAST</span>
+        <h2 class="section-heading">Characters of Hawkins</h2>
+        <p class="section-subheading">Heroes, survivors, and monsters — meet the faces of Stranger Things.</p>
+      </div>
+
+      <div class="characters-grid">
+
+        <div class="character-card scroll-reveal delay-1" data-character="eleven">
+          <div class="char-bg eleven-bg"></div>
+          <div class="char-overlay"></div>
+          <div class="char-info">
+            <span class="char-number">011</span>
+            <h3 class="char-name">Eleven</h3>
+            <p class="char-actor">Millie Bobby Brown</p>
+            <p class="char-desc">A girl with psychokinetic powers who escaped Hawkins National Laboratory. She is the key to everything.</p>
+            <div class="char-power">
+              <span class="power-tag">Telekinesis</span>
+              <span class="power-tag">Remote Viewing</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="character-card scroll-reveal delay-2" data-character="mike">
+          <div class="char-bg mike-bg"></div>
+          <div class="char-overlay"></div>
+          <div class="char-info">
+            <span class="char-number">Mike</span>
+            <h3 class="char-name">Mike Wheeler</h3>
+            <p class="char-actor">Finn Wolfhard</p>
+            <p class="char-desc">The group's leader and Eleven's closest friend. Brave, loyal, and fiercely protective of those he loves.</p>
+            <div class="char-power">
+              <span class="power-tag">Leader</span>
+              <span class="power-tag">D&amp;D Dungeon Master</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="character-card scroll-reveal delay-3" data-character="dustin">
+          <div class="char-bg dustin-bg"></div>
+          <div class="char-overlay"></div>
+          <div class="char-info">
+            <span class="char-number">Dustin</span>
+            <h3 class="char-name">Dustin Henderson</h3>
+            <p class="char-actor">Gaten Matarazzo</p>
+            <p class="char-desc">The group's tech genius and the most optimistic member of the party. His radio skills save lives.</p>
+            <div class="char-power">
+              <span class="power-tag">Inventor</span>
+              <span class="power-tag">Science Whiz</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="character-card scroll-reveal delay-1" data-character="will">
+          <div class="char-bg will-bg"></div>
+          <div class="char-overlay"></div>
+          <div class="char-info">
+            <span class="char-number">Will</span>
+            <h3 class="char-name">Will Byers</h3>
+            <p class="char-actor">Noah Schnapp</p>
+            <p class="char-desc">The boy who started it all. His disappearance into the Upside Down set the entire story in motion.</p>
+            <div class="char-power">
+              <span class="power-tag">Survivor</span>
+              <span class="power-tag">Spy</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="character-card scroll-reveal delay-2" data-character="hopper">
+          <div class="char-bg hopper-bg"></div>
+          <div class="char-overlay"></div>
+          <div class="char-info">
+            <span class="char-number">Chief</span>
+            <h3 class="char-name">Jim Hopper</h3>
+            <p class="char-actor">David Harbour</p>
+            <p class="char-desc">Hawkins' Chief of Police. Gruff but deeply caring, he becomes a father figure to Eleven.</p>
+            <div class="char-power">
+              <span class="power-tag">Combat</span>
+              <span class="power-tag">Protector</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="character-card scroll-reveal delay-3" data-character="joyce">
+          <div class="char-bg joyce-bg"></div>
+          <div class="char-overlay"></div>
+          <div class="char-info">
+            <span class="char-number">Joyce</span>
+            <h3 class="char-name">Joyce Byers</h3>
+            <p class="char-actor">Winona Ryder</p>
+            <p class="char-desc">A determined, fiercely loving mother who refuses to stop searching for her son no matter the cost.</p>
+            <div class="char-power">
+              <span class="power-tag">Fearless</span>
+              <span class="power-tag">Investigator</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ SEASONS ═══════════════ -->
+  <section id="seasons">
+    <div class="section-inner">
+      <div class="section-header scroll-reveal">
+        <span class="section-tag">THE JOURNEY</span>
+        <h2 class="section-heading">Four Seasons of Terror</h2>
+        <p class="section-subheading">Each season descends deeper into the darkness of Hawkins.</p>
+      </div>
+
+      <div class="seasons-container">
+
+        <div class="season-card scroll-reveal delay-1">
+          <div class="season-number-bg">01</div>
+          <div class="season-badge">Season 1</div>
+          <div class="season-year">2016</div>
+          <h3 class="season-title">The Vanishing of Will Byers</h3>
+          <p class="season-desc">A young boy vanishes, and a girl with mysterious powers emerges from a secret government lab. The town of Hawkins will never be the same.</p>
+          <div class="season-tags">
+            <span>8 Episodes</span>
+            <span>88% RT</span>
+          </div>
+          <div class="season-threat">
+            <span class="threat-label">Threat:</span>
+            <span class="threat-name">The Demogorgon</span>
+          </div>
+        </div>
+
+        <div class="season-card scroll-reveal delay-2">
+          <div class="season-number-bg">02</div>
+          <div class="season-badge">Season 2</div>
+          <div class="season-year">2017</div>
+          <h3 class="season-title">The Mind Flayer Awakens</h3>
+          <p class="season-desc">Will Byers is back — but something came back with him. A monstrous Shadow rises over Hawkins, and a new hero joins the fight.</p>
+          <div class="season-tags">
+            <span>9 Episodes</span>
+            <span>94% RT</span>
+          </div>
+          <div class="season-threat">
+            <span class="threat-label">Threat:</span>
+            <span class="threat-name">The Mind Flayer</span>
+          </div>
+        </div>
+
+        <div class="season-card scroll-reveal delay-3">
+          <div class="season-number-bg">03</div>
+          <div class="season-badge">Season 3</div>
+          <div class="season-year">2019</div>
+          <h3 class="season-title">The Battle of Starcourt</h3>
+          <p class="season-desc">Summer in Hawkins brings a new mall, Russian spies, and a sinister plot to re-open the gate to the Upside Down.</p>
+          <div class="season-tags">
+            <span>8 Episodes</span>
+            <span>89% RT</span>
+          </div>
+          <div class="season-threat">
+            <span class="threat-label">Threat:</span>
+            <span class="threat-name">The Flayed</span>
+          </div>
+        </div>
+
+        <div class="season-card scroll-reveal delay-1 season-card--featured">
+          <div class="season-number-bg">04</div>
+          <div class="season-badge season-badge--new">Season 4</div>
+          <div class="season-year">2022</div>
+          <h3 class="season-title">Vecna's Curse</h3>
+          <p class="season-desc">A new evil — Vecna — emerges from the Upside Down, hunting the teenagers of Hawkins while secrets about Eleven's origin are finally revealed.</p>
+          <div class="season-tags">
+            <span>9 Episodes</span>
+            <span>92% RT</span>
+          </div>
+          <div class="season-threat">
+            <span class="threat-label">Threat:</span>
+            <span class="threat-name">Vecna / One</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ UPSIDE DOWN ═══════════════ -->
+  <section id="upside-down">
+    <div class="ud-bg"></div>
+    <div class="ud-particles" id="ud-particles"></div>
+    <div class="ud-vines" aria-hidden="true">
+      <div class="vine vine-1"></div>
+      <div class="vine vine-2"></div>
+      <div class="vine vine-3"></div>
+      <div class="vine vine-4"></div>
+    </div>
+
+    <div class="ud-content">
+      <div class="ud-text scroll-reveal">
+        <span class="section-tag ud-tag">THE OTHER SIDE</span>
+        <h2 class="ud-heading">The Upside Down</h2>
+        <p class="ud-body">A dark reflection of our world — cold, decaying, and alive with malevolent intelligence. The Upside Down exists in a parallel dimension overlapping our own. Its atmosphere is toxic, its skies permanently dark, and its ground covered with a strange biological matter.</p>
+        <p class="ud-body">The Mind Flayer, an enormous shadow entity, rules this dimension with a hive mind — commanding the Demogorgons and Demodogs as extensions of its will.</p>
+        <div class="ud-facts">
+          <div class="ud-fact scroll-reveal delay-1">
+            <div class="fact-icon">⚡</div>
+            <h4>Electromagnetic Anomalies</h4>
+            <p>The Upside Down disrupts electronics, powers compasses, and bleeds through to our world via emotional trauma.</p>
+          </div>
+          <div class="ud-fact scroll-reveal delay-2">
+            <div class="fact-icon">🌿</div>
+            <h4>Hive Organism</h4>
+            <p>Tendrils and spore-releasing vines connect every creature in the Upside Down to the Mind Flayer's consciousness.</p>
+          </div>
+          <div class="ud-fact scroll-reveal delay-3">
+            <div class="fact-icon">🌑</div>
+            <h4>Timeless Decay</h4>
+            <p>Time moves differently there. The dimension reflects Hawkins as it was in 1983, frozen in a state of perpetual rot.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ MONSTERS ═══════════════ -->
+  <section id="monsters">
+    <div class="section-inner">
+      <div class="section-header scroll-reveal">
+        <span class="section-tag">BEWARE</span>
+        <h2 class="section-heading">Creatures of the Dark</h2>
+        <p class="section-subheading">Not everything that comes through the Gate stays in the dark.</p>
+      </div>
+
+      <div class="monsters-grid">
+
+        <div class="monster-card scroll-reveal delay-1">
+          <div class="monster-icon demo-icon">🌸</div>
+          <div class="monster-glow"></div>
+          <h3 class="monster-name">Demogorgon</h3>
+          <p class="monster-season">Season 1 &amp; 2</p>
+          <p class="monster-desc">A predatory creature from the Upside Down with a flower-like head that splits open to reveal rows of teeth. It hunts by following blood.</p>
+          <div class="monster-threat-meter">
+            <span>Threat Level</span>
+            <div class="meter-bar">
+              <div class="meter-fill" style="--fill: 80%"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="monster-card scroll-reveal delay-2 monster-card--boss">
+          <div class="monster-icon mf-icon">🕸️</div>
+          <div class="monster-glow"></div>
+          <h3 class="monster-name">The Mind Flayer</h3>
+          <p class="monster-season">Season 2, 3 &amp; 4</p>
+          <p class="monster-desc">A colossal shadow entity of immense intelligence. The true ruler of the Upside Down. It can possess humans and use them as weapons.</p>
+          <div class="monster-threat-meter">
+            <span>Threat Level</span>
+            <div class="meter-bar">
+              <div class="meter-fill" style="--fill: 98%"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="monster-card scroll-reveal delay-3">
+          <div class="monster-icon vecna-icon">💀</div>
+          <div class="monster-glow"></div>
+          <h3 class="monster-name">Vecna</h3>
+          <p class="monster-season">Season 4</p>
+          <p class="monster-desc">Once a human boy named Henry Creel, Vecna is the first and most powerful being of the Upside Down — a terrifying humanoid with godlike powers.</p>
+          <div class="monster-threat-meter">
+            <span>Threat Level</span>
+            <div class="meter-bar">
+              <div class="meter-fill" style="--fill: 100%"></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ QUOTE PARALLAX ═══════════════ -->
+  <section id="parallax-quote">
+    <div class="parallax-bg" id="parallax-bg"></div>
+    <div class="parallax-overlay"></div>
+    <div class="parallax-content scroll-reveal">
+      <blockquote class="big-quote">
+        "Friends don't lie."
+      </blockquote>
+      <cite class="quote-attr">— Eleven, Stranger Things</cite>
+    </div>
+  </section>
+
+  <!-- ═══════════════ HAWKINS RADIO ═══════════════ -->
+  <section id="radio-section">
+    <div class="section-inner">
+      <div class="radio-grid">
+        <div class="radio-visual scroll-reveal">
+          <div class="radio-device">
+            <div class="radio-body">
+              <div class="radio-display">
+                <div class="radio-freq">--- MHz</div>
+                <div class="radio-signal">
+                  <div class="signal-bar"></div>
+                  <div class="signal-bar"></div>
+                  <div class="signal-bar"></div>
+                  <div class="signal-bar"></div>
+                  <div class="signal-bar"></div>
+                </div>
+              </div>
+              <div class="radio-knobs">
+                <div class="knob"></div>
+                <div class="knob"></div>
+                <div class="knob knob-large"></div>
+              </div>
+              <div class="radio-label">HAWKINS A/V CLUB</div>
+              <div class="radio-antenna"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="radio-text scroll-reveal delay-2">
+          <span class="section-tag">DUSTIN'S CORNER</span>
+          <h2 class="section-heading">Communication is <br/>Everything</h2>
+          <p class="story-body">In Hawkins, walkie-talkies and ham radios aren't just toys. They are lifelines across the dimensions — connecting our world to the Upside Down and keeping the party together when everything falls apart.</p>
+          <div class="morse-code">
+            <span class="morse" aria-label="SOS in morse code">· · · — — — · · ·</span>
+            <span class="morse-label">S.O.S — Hawkins Frequency</span>
+          </div>
+          <div class="typing-container">
+            <p id="typing-text" class="typing-text"></p>
+            <span class="cursor-blink">|</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ FOOTER ═══════════════ -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <span class="logo-text">STRANGER</span>
+        <span class="logo-text-things">THINGS</span>
+      </div>
+      <p class="footer-tagline">Will you survive the Upside Down?</p>
+      <div class="footer-links">
+        <a href="#story">Story</a>
+        <a href="#characters">Characters</a>
+        <a href="#seasons">Seasons</a>
+        <a href="#upside-down">Upside Down</a>
+        <a href="#monsters">Monsters</a>
+      </div>
+      <div class="footer-badges">
+        <span class="badge">★ Emmy Award Winner</span>
+        <span class="badge">Netflix Original</span>
+        <span class="badge">Peabody Nominated</span>
+      </div>
+      <p class="footer-copy">© 2024 Stranger Things Fan Site. Not affiliated with Netflix. Created with ♥ for Hawkins.</p>
+    </div>
+    <div class="footer-vines" aria-hidden="true">
+      <div class="fvine fv1"></div>
+      <div class="fvine fv2"></div>
+      <div class="fvine fv3"></div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
